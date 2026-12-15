@@ -1047,3 +1047,6 @@ header .purpose {
   .agentGraphLayout figure { width: 100%; border-top: 1px solid var(--line); }
   .agentGraphLayout figure img { max-height: 330px; }
 }
+@media print {
+  #career dl > div { padding-block: 5px; }
+}

@@ -126,6 +126,10 @@ export function Career() {
           <dd>9기 AI 개발자 과정 · 반장 및 프로젝트 팀장 / 빅프로젝트 EXCELLENCE상 (팀 수상)</dd>
         </div>
         <div>
+          <dt>Amazon Web Services</dt>
+          <dd>AWS Cloud Practitioner Essentials · AWS Technical Essentials 수료 (2025.02)</dd>
+        </div>
+        <div>
           <dt>자격 및 어학</dt>
           <dd>정보처리기사 · SQLD · TOEIC Speaking IH</dd>
         </div>
