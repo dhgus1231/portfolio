@@ -1,3 +1,4 @@
+import AgentGraph from './AgentGraph'
 import './portfolio.css'
 import { useEffect, useState } from 'react'
 import { Profile, Career } from './Profile'
@@ -102,15 +103,19 @@ function CaseStudy({ project: p }) {
           <p>{p.contribution}</p>
         </div>
       </div>
-      <h2>{p.heading}</h2>
-      {p.description && <p>{p.description}</p>}
-      {p.flows.map((steps) => (
-        <div className="flow" key={steps[0]}>
-          {steps.map((step) => (
-            <span key={step}>{step}</span>
+      {['aivle-minip2', 'aivle-minip3'].includes(p.id) ? (
+        <AgentGraph projectId={p.id} />
+      ) : (
+        <>
+          <h2>{p.heading}</h2>
+          {p.description && <p>{p.description}</p>}
+          {p.flows.map((steps) => (
+            <div className="flow" key={steps[0]}>
+              {steps.map((step) => <span key={step}>{step}</span>)}
+            </div>
           ))}
-        </div>
-      ))}
+        </>
+      )}
       {!printOrder.includes(p.id) && <h2>{p.summary}</h2>}
       <Evidence id={p.id} />
       <details className="web" open={!printOrder.includes(p.id)}>
