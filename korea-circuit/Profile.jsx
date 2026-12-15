@@ -123,7 +123,7 @@ export function Career() {
         </div>
         <div>
           <dt>KT AIVLE School</dt>
-          <dd>9기 AI 개발자 과정 · 반장 및 프로젝트 팀장 / 빅프로젝트 우수상 (팀 수상)</dd>
+          <dd>9기 AI 개발자 과정 · 반장 및 프로젝트 팀장 / 빅프로젝트 EXCELLENCE상 (팀 수상)</dd>
         </div>
         <div>
           <dt>자격 및 어학</dt>
