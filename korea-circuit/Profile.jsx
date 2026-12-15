@@ -57,6 +57,17 @@ export function Profile() {
           <p>실시간 상담 서버를 구축하고 풋살 선수의 위치를 수집·분석하는 시스템을 개발했습니다.</p>
         </div>
       </div>
+      <h2>실무 경험</h2>
+      <div className="grid two experienceSummary">
+        <a className="jump" href="#wiseitech">
+          <b>위세아이텍 · 인턴</b>
+          <p>공공데이터 품질을 검토하고 Excel 적재와 반복 업무를 자동화했습니다.</p>
+        </a>
+        <a className="jump" href="#uwb">
+          <b>DKE Lab · 학부연구생</b>
+          <p>제조 현장용 UWB 측위 시스템을 개발해 납품했습니다.</p>
+        </a>
+      </div>
       <h2>주요 프로젝트</h2>
       <div className="grid three">
         {['ai-voice', 'aide', 'uwb'].map((id) => {
@@ -70,9 +81,6 @@ export function Profile() {
         })}
       </div>
       <div className="strip">
-        <p>
-          <b>한국기술교육대학교</b> 컴퓨터공학부 / <b>위세아이텍</b> 인턴 / <b>DKE Lab</b> 학부연구생
-        </p>
         <p>
           Claude Code · Codex / Python · Java · Spring Boot · FastAPI · LangGraph · RAG · SQL · Docker ·
           Kafka

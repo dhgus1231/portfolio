@@ -1,3 +1,5 @@
+import RequirementsExample from './RequirementsExample'
+
 export default function Skills() {
   return (
     <>
@@ -46,11 +48,7 @@ export default function Skills() {
         팀과 함께 분석 결과가 검증을 통과하지 못하면 다시 처리하는 흐름을 설계했습니다. 저는 미처리
         리뷰를 조회해 결과를 저장하는 작업을 구현하고, LangSmith에서 각 리뷰의 처리 경로를 확인했습니다.
       </p>
-      <h2>Codex · 웹 기능 회귀 검사</h2>
-      <p>
-        React 화면을 수정할 때 Codex로 브라우저 테스트를 실행해 프로젝트 필터, 상세 이동, 뒤로 가기가
-        작은 화면과 큰 화면에서 모두 동작하는지 확인했습니다.
-      </p>
+      <RequirementsExample />
       <div className="web">
         <a className="back" href="#trouble/aide">
           AIDE 문제 해결 기록 →
