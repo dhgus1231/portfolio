@@ -1062,3 +1062,7 @@ header .purpose {
 }
 .requirementsExample details h3 { margin-top: 18px; }
 .requirementsExample .requirementEvidence { display: block; margin-top: 5px; }
+@media print {
+  #profile .grid > div, #profile .grid > a { padding-block: 8px; }
+  #profile h2 { margin-top: .5em; }
+}
